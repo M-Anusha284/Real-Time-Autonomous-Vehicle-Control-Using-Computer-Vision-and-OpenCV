@@ -1,0 +1,4 @@
+Real-Time Autonomous Vehicle Control Using Computer Vision and OpenCV
+Developed a real-time autonomous vehicle control system capable of detecting road lanes and making intelligent steering decisions using live camera input. Implemented computer vision techniques with OpenCV and NumPy for lane tracking, edge detection, and real-time video processing. The system analyzes the driving environment and generates navigation decisions such as left, right, or straight movement to simulate autonomous driving behavior. Designed with scalability for future enhancements including obstacle detection, traffic sign recognition, emergency braking, ROS-Gazebo integration, and deep learning-based object detection using TensorFlow/PyTorch.
+
+Technologies Used: Python, OpenCV, NumPy, Computer Vision, Real-Time Video Processing, VS Code.
